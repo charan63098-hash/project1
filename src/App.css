@@ -1,0 +1,32 @@
+.app{
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.app .header{
+    height: 50px;
+    background: dodgerblue;
+    color: white;
+    font-size: 14pt;
+    font-weight: bold;
+    line-height: 50px;
+    text-align: center;
+}
+.app .footer{
+    height: 30px;
+    background: red;
+    color: white;
+    font-size: 8pt;
+    line-height: 30px;
+    text-align: center;
+    margin-top: auto;
+}
+.app .section{
+    overflow: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    flex: 1 1 auto;
+}
